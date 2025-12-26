@@ -1,0 +1,61 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.pytype/
+*.log
+
+# =========================
+# Virtual Environment
+# =========================
+fastapiAuth/
+venv/
+.venv/
+
+# =========================
+# Environment variables
+# =========================
+.env
+*.env
+
+# =========================
+# Database
+# =========================
+*.sqlite
+*.db
+
+# =========================
+# Alembic
+# =========================
+alembic.ini
+migrations/versions/*.pyc
+migrations/versions/__pycache__/
+
+# =========================
+# IDE / Editors
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Build / Distribution
+# =========================
+build/
+di
