@@ -1,8 +1,8 @@
 ## to create env:-
 
-python -m venv venv-fastapi
+python -m venv fastapiAuth
 
-venv-fastapi\Scripts\activate
+fastapiAuth\Scripts\activate
 
 (update pip whenever you create a virtual env.)
 
@@ -12,7 +12,7 @@ pip install -r requirements.txt
 
 ## to run
 
-uvicorn main:app --reload --port 8080 
+uvicorn main:app --reload --port 7000 
 (cant use in production better for development)
 
 ## to check api run fine --> swagger UI
